@@ -40,6 +40,10 @@ h2+.service-index{margin-top:1.25rem}
 .site-footer .footer-bottom{border-top:1px solid var(--line)}
 .footer-credit{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
 .footer-signature{color:#000}.footer-heart{color:var(--accent)}
+.footer-social{gap:.45rem;align-items:center}
+.footer-social a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%}
+.footer-social a:hover{color:var(--accent);border-color:var(--accent)}
+.footer-social svg{display:block;width:21px;height:21px}
 @media(max-width:630px){.site-footer .footer-grid{grid-template-columns:1fr}}
 @media(max-width:1000px){header nav{order:3;width:100%}}
 @media(max-width:1000px){.tax-nav div{left:auto;right:0}}
