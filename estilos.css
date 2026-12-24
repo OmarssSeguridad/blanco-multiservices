@@ -80,6 +80,11 @@ nav [aria-current=page]{text-decoration-color:var(--accent);text-decoration-thic
 .home-team-photo img{display:block;width:100%;height:auto}
 .home-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding-top:1.5rem}
 .home-photos img{aspect-ratio:3 / 2}
+.office-light img{filter:brightness(1.09)}
+.contact-desk{margin-bottom:1rem}
+.contact-desk img{aspect-ratio:4 / 3;object-position:center 65%}
+.tax-time-photo{width:min(100%,39rem);margin-inline:auto}
+.tax-time-photo img{aspect-ratio:4 / 3;object-position:center 65%;filter:brightness(1.05)}
 @media(max-width:580px){.home-photos{grid-template-columns:1fr}}
 
 .editorial-photo{position:relative;margin:0;overflow:hidden;border-radius:1rem 1rem 3rem 1rem;background:var(--warm)}
